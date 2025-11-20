@@ -31,7 +31,7 @@ body {
     background-color: white;
 }
 
-section {
+.section1 {
     display: flex;
     gap: 24px;
     padding-left: 137px;
