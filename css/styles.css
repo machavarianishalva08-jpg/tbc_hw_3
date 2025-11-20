@@ -1,0 +1,40 @@
+.text1 {
+    font-family: Roboto;
+    display: flex;
+    vertical-align: middle;
+    height: 13px;
+    font-weight: 700;
+    padding-left: 137px;
+    padding-top: 21px;
+    gap: 50px;
+}
+
+.header {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    width: 120;
+    height: 28;
+    padding-left: 137px;
+    margin-top:75px ;
+}
+.card {
+    display: inline-block;
+    vertical-align: middle;
+    width: 360px;
+    height:360px;
+    
+}
+div.bot {
+    padding-top: 68px;
+    padding-left: 37px;
+
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+
+
+}
